@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/api-order",
+    "description": "Package api-order for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ApiOrder\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "league/flysystem": "^3.0",
+        "spatie/laravel-permission": "^6.0",
+        "symfony/event-dispatcher": "^7.0",
+        "symfony/mailer": "^7.0",
+        "symfony/http-foundation": "^7.0"
+    },
+    "require-dev": {
+        "behat/behat": "^3.14",
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
